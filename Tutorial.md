@@ -4,9 +4,9 @@
 
 </div>
 
-# Video Tutorial (Available Soon)
+# Video Tutorial
 
-
+[![Watch the video](https://img.youtube.com/vi/cSgbEMtVTxk/hqdefault.jpg)](https://youtu.be/cSgbEMtVTxk)
 
 How to setup My Fedora Linux dotfiles for a Hyprland-looks in **GNOME**.
 
