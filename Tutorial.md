@@ -68,7 +68,7 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git $ZSH_CUSTOM/p
 ```bash
 #!/bin/bash
 mv ~/.zshrc ".zshrc-$(date +%Y%m%d_%H%M%S)"
-ln -s ~/.rion-dotfiles/.zshrc ~/.zshrc
+ln -s ~/.rion-dotfiles/.zshrc.example ~/.zshrc
 ```
 
 #### wezterm
